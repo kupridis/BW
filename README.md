@@ -972,7 +972,7 @@ Install Visual Studio 2022 community: [VS2022](https://learn.microsoft.com/en-us
 Install Nvidia CUDA 13.3: [CUDA 13.4](https://developer.nvidia.com/cuda-13-3-0-download-archive)  
 choose Windows version, exe(local), install...
 
-Install OpenSSL from https://slproweb.com/products/Win32OpenSSL.html Win64 OpenSSL v4.1.0 EXE | MSI or a newer version
+Install [OpenSSL](https://slproweb.com/products/Win32OpenSSL.html) Win64 OpenSSL v4.1.0 EXE | MSI or a newer version
 
 Run `BW.sln` solution files and build in `x64 Release` mode.
 

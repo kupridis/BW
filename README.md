@@ -302,13 +302,12 @@ BW.exe -a adr.bin -words words.txt -mode 2 -root "The "
 ---
 
 ## 🧠 Rapid brute-force attack on two different files  
-The file contains words (and more), each on a new line.
-The first line from `words.txt` is taken, and all lines from `words2.txt` are added to it.
-Then the second line, the third line, and so on... There is no incrementing involved here.
+The file contains words (and more), each on a new line.  
+The first line from `words.txt` is taken, and all lines from `words2.txt` are added to it.  
+Then the second line, the third line, and so on... There is no incrementing involved here.  
 Once there are no more lines in the first file, the program will stop.  
 [![example](https://github.com/user-attachments/assets/3194cabd-ee51-45c1-9ae5-b0b61ebffdc2)](https://t.me/cuda8)
 <br>
-
 
 `
 BW.exe -a adr.bin -words words.txt -words2 words2.txt

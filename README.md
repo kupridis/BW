@@ -14,6 +14,7 @@
 9. Many modes operate using registers and L1/L2 cache, ensuring high speed.  
 10. Supports very long phrases of up to 250 characters, as well as various languages  
 
+[![Windows](https://img.shields.io/badge/Windows_11-0078d4?style=for-the-badge&logo=windows-11&logoColor=white)](https://t.me/cuda8)  [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://t.me/cuda8) [![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://t.me/cuda8) [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://t.me/cuda8) [![VS 2022](https://img.shields.io/badge/Visual_Studio%202022-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white)](https://t.me/cuda8) [![CUDA 13.3](https://img.shields.io/badge/CUDA-13.3-76B900?style=for-the-badge&logo=nvidia)](https://t.me/cuda8)
 
 > [!NOTE]  
 > A historical BTC address database 53.5 GB in its original form, or 29 GB in binary  
@@ -30,40 +31,37 @@ The fact that one 4090 GPU runs in 24 hours is a legendary CPU program brainflay
 
 #### The program searches for 4 types of addresses simultaneously:  
 
-![P2PKH_UNCOMPRESSED](https://img.shields.io/badge/P2PKH_UNCOMPRESSED-EAB300?style=for-the-badge&logo=Bitcoin&logoColor=white) 
-![P2PKH](https://img.shields.io/badge/P2PKH-EAB300?style=for-the-badge&logo=Bitcoin&logoColor=white) 
-![P2SH](https://img.shields.io/badge/P2SH-EAB300?style=for-the-badge&logo=Bitcoin&logoColor=white) 
-![Bech32](https://img.shields.io/badge/Bech32-EAB300?style=for-the-badge&logo=Bitcoin&logoColor=white) 
+[![P2PKH_UNCOMPRESSED](https://img.shields.io/badge/P2PKH_UNCOMPRESSED-EAB300?style=for-the-badge&logo=Bitcoin&logoColor=white)](https://t.me/cuda8) 
+[![P2PKH](https://img.shields.io/badge/P2PKH-EAB300?style=for-the-badge&logo=Bitcoin&logoColor=white)](https://t.me/cuda8) 
+[![P2SH](https://img.shields.io/badge/P2SH-EAB300?style=for-the-badge&logo=Bitcoin&logoColor=white)](https://t.me/cuda8) 
+[![Bech32](https://img.shields.io/badge/Bech32-EAB300?style=for-the-badge&logo=Bitcoin&logoColor=white)](https://t.me/cuda8) 
 
-![telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white) To buy the program [cuda8](https://t.me/cuda8) or `@phrutis`
 
 ## 🧮 Card speed table
 
-| GPU card | -bits | Speed max* | minikeys | Warp |
-|--------------------------|-------|-------------|--------|-------|
-| ![RTX 5090](https://img.shields.io/badge/NVIDIA-RTX%205090-76B900?style=for-the-badge&logo=nvidia&logoColor=white)    | 24	| 540 Mkeys/s |  |  |
-| ![RTX 4090](https://img.shields.io/badge/NVIDIA-RTX%204090-76B900?style=for-the-badge&logo=nvidia&logoColor=white)    | 24	| 360 Mkeys/s | 15.9 Gkeys/s | 32 |
-| ![A100](https://img.shields.io/badge/NVIDIA-A100-76B900?style=for-the-badge&logo=nvidia&logoColor=white) | 24 | 180 Mkeys/s |  |  |
-| ![A6000](https://img.shields.io/badge/NVIDIA-A6000-76B900?style=for-the-badge&logo=nvidia&logoColor=white) | 24 | 180 Mkeys/s |  |  |
-| ![RTX 3090](https://img.shields.io/badge/NVIDIA-RTX%203090-76B900?style=for-the-badge&logo=nvidia&logoColor=white) | 24 | 180 Mkeys/s |  |  |
-| ![RTX 3080 Ti](https://img.shields.io/badge/NVIDIA-RTX%203080%20Ti-76B900?style=for-the-badge&logo=nvidia&logoColor=white) | 24 | 170 Mkeys/s |  |  |
-| ![RTX 3080](https://img.shields.io/badge/NVIDIA-RTX%203080-76B900?style=for-the-badge&logo=nvidia&logoColor=white) | 24 | 150 Mkeys/s |  |  |
-| ![RTX 3070 Ti](https://img.shields.io/badge/NVIDIA-RTX%203070%20Ti-76B900?style=for-the-badge&logo=nvidia&logoColor=white) | 24 | 120 Mkeys/s |  |  |
-| ![RTX 3070](https://img.shields.io/badge/NVIDIA-RTX%203070-76B900?style=for-the-badge&logo=nvidia&logoColor=white) | 24 | 110 Mkeys/s |  |  |
-| ![RTX 3060](https://img.shields.io/badge/NVIDIA-RTX%203060-76B900?style=for-the-badge&logo=nvidia&logoColor=white) | 24 | 70 Mkeys/s |  |  |
-| ![RTX 2080 S](https://img.shields.io/badge/NVIDIA-RTX%202080%20S-76B900?style=for-the-badge&logo=nvidia&logoColor=white) | 24 | 70 Mkeys/s |  |  |
-| ![RTX 2070](https://img.shields.io/badge/NVIDIA-RTX%202070-76B900?style=for-the-badge&logo=nvidia&logoColor=white) | 24 | 50 Mkeys/s |  |  |
-| ![CMP HX](https://img.shields.io/badge/NVIDIA-CMP%20HX-76B900?style=for-the-badge&logo=nvidia&logoColor=white) | 24 | work |  |  |
-| ![AMD Cards not supported](https://img.shields.io/badge/amd%20not%20supported-ED1C24?style=for-the-badge&logo=amd&logoColor=white) | --- | --- | --- | --- |
+| GPU card | -bits | Speed max* | minikeys |
+|--------------------------|-------|-------------|--------|
+| [![RTX 5090](https://img.shields.io/badge/NVIDIA-RTX%205090-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://t.me/cuda8)    | 24	| 540 Mkeys/s |  |
+| [![RTX 4090](https://img.shields.io/badge/NVIDIA-RTX%204090-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://t.me/cuda8)    | 24	| 360 Mkeys/s | 15.9 Gkeys/s |
+| [![A100](https://img.shields.io/badge/NVIDIA-A100-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://t.me/cuda8) | 24 | 180 Mkeys/s |  |
+| [![A6000](https://img.shields.io/badge/NVIDIA-A6000-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://t.me/cuda8) | 24 | 180 Mkeys/s |  |
+| [![RTX 3090](https://img.shields.io/badge/NVIDIA-RTX%203090-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://t.me/cuda8) | 24 | 180 Mkeys/s |  |
+| [![RTX 3080 Ti](https://img.shields.io/badge/NVIDIA-RTX%203080%20Ti-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://t.me/cuda8) | 24 | 170 Mkeys/s |  |
+| [![RTX 3080](https://img.shields.io/badge/NVIDIA-RTX%203080-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://t.me/cuda8) | 24 | 150 Mkeys/s |  |
+| [![RTX 3070 Ti](https://img.shields.io/badge/NVIDIA-RTX%203070%20Ti-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://t.me/cuda8) | 24 | 120 Mkeys/s |  |
+| [![RTX 3070](https://img.shields.io/badge/NVIDIA-RTX%203070-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://t.me/cuda8) | 24 | 110 Mkeys/s |  |
+| [![RTX 3060](https://img.shields.io/badge/NVIDIA-RTX%203060-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://t.me/cuda8) | 24 | 70 Mkeys/s |  |
+| [![RTX 2080 S](https://img.shields.io/badge/NVIDIA-RTX%202080%20S-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://t.me/cuda8) | 24 | 70 Mkeys/s |  |
+| [![RTX 2070](https://img.shields.io/badge/NVIDIA-RTX%202070-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://t.me/cuda8) | 24 | 50 Mkeys/s |  |
+| [![CMP HX](https://img.shields.io/badge/NVIDIA-CMP%20HX-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://t.me/cuda8) | 24 | work |  |
+| [![AMD Cards not supported](https://img.shields.io/badge/amd%20not%20supported-ED1C24?style=for-the-badge&logo=amd&logoColor=white)](https://t.me/cuda8) | --- | --- | --- |
 
 * 1 MKey = 1000000 passwords or words per sec.
 * In some modes, the speed may vary.
 
 
 # 🧠 Read from file  
-<img width="1612" height="900" alt="from_file" src="https://github.com/user-attachments/assets/c3d9e5a5-5a71-450f-9249-6d283a388a27" />
-<br>
-<br>
+[![read_from_fil](https://github.com/user-attachments/assets/c3d9e5a5-5a71-450f-9249-6d283a388a27)](https://t.me/cuda8)
 
 `
 BW.exe -a adr.bin -file dic.txt
@@ -142,8 +140,7 @@ This is designed to make it easier to search through iterations within the histo
 #### MODE 11  
 Check the raw bytes for all iterations (except the first):
 
-<img width="1595" height="897" alt="mode_11" src="https://github.com/user-attachments/assets/78d8ce44-6a50-4f1c-93d5-2559bf95b2aa" />  
-<br>
+[![mode_11](https://github.com/user-attachments/assets/78d8ce44-6a50-4f1c-93d5-2559bf95b2aa)](https://t.me/cuda8)  
 <br>
 
 `
@@ -375,7 +372,7 @@ Note that higher `-plus` values proportionally reduce overall throughput.
 ##### The toolbar displays the last line of the chunk.  
 ##### It supports large rule files and removes junk or unsupported entries.
 
-<img width="1603" height="887" alt="rules" src="https://github.com/user-attachments/assets/19fcb9ad-e2d6-43fc-aa7b-d15858443037" />
+[![rules](https://github.com/user-attachments/assets/19fcb9ad-e2d6-43fc-aa7b-d15858443037)](https://t.me/cuda8)
 <br>
 <br>
 
@@ -435,7 +432,7 @@ You can also use iterations and other modes.
 ---
 
 # Cassascius Minikeys v1 (22 symbols)  
-<img width="674" height="540" alt="original" src="https://github.com/user-attachments/assets/7dd0f2c1-607f-4cc7-b445-0ed5a5be8437" />   
+[![casasscius](https://github.com/user-attachments/assets/7dd0f2c1-607f-4cc7-b445-0ed5a5be8437)](https://t.me/cuda8) 
 <br>
 <br>
 
@@ -450,7 +447,7 @@ You can also use iterations and other modes.
 #### MODE 1  
 SEED-based timing, test mode! Upon restart, the keys are generated randomly, but in the same sequence.
 
-<img width="1605" height="892" alt="mini" src="https://github.com/user-attachments/assets/85199ef4-ce20-4e9b-a4ea-5666546beae1" />
+[![mode_1](https://github.com/user-attachments/assets/85199ef4-ce20-4e9b-a4ea-5666546beae1)](https://t.me/cuda8)
 <br>
 <br>
 
@@ -463,7 +460,7 @@ BW.exe -a adr.bin -minikeys -mode 1
 #### MODE 2  
 CPU random Oussama4422 (every 2 seconds new key) + sequential key search  
 
-<img width="1183" height="664" alt="minikeys_mode_2" src="https://github.com/user-attachments/assets/28136541-1627-4d4d-80ec-6f60d3197d84" />
+[![mode_2](https://github.com/user-attachments/assets/28136541-1627-4d4d-80ec-6f60d3197d84)](https://t.me/cuda8)
 <br>
 <br>
 
@@ -522,7 +519,7 @@ The modes below show how these word will be combined into a phrase.
 #### MODE 1  
 wordwordword...
 
-<img width="1600" height="893" alt="mode1" src="https://github.com/user-attachments/assets/955b3599-8672-4bea-b9c4-92e80da3ef93" />
+[![mode_11](https://github.com/user-attachments/assets/955b3599-8672-4bea-b9c4-92e80da3ef93)](https://t.me/cuda8)
 <br>
 <br>
 
@@ -597,7 +594,7 @@ The file contains words (and more), each on a new line.
 The first line from `words.txt` is taken, and all lines from `words2.txt` are added to it.
 Then the second line, the third line, and so on... There is no incrementing involved here.
 Once there are no more lines in the first file, the program will stop.  
-<img width="1609" height="900" alt="77777" src="https://github.com/user-attachments/assets/3194cabd-ee51-45c1-9ae5-b0b61ebffdc2" />
+[![example](https://github.com/user-attachments/assets/3194cabd-ee51-45c1-9ae5-b0b61ebffdc2)](https://t.me/cuda8)
 <br>
 <br>
 
@@ -627,7 +624,7 @@ py gen.py | BW.exe -a adr.bin -inputIn
 
 ---
 
-### ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)  
+### [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://t.me/cuda8) [![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://t.me/cuda8)  
 
 `
 chmod +x BW
@@ -758,7 +755,9 @@ Be sure to test your specific language.
 
 **How to buy the program?**
     
-https://t.me/cuda8 or @phrutis  
+[![Telegram @phrutis](https://img.shields.io/badge/Telegram-@phrutis-26A5E4?logo=telegram)](https://t.me/phrutis)  
+To buy the program online  
+[![Telegram @phrutis](https://img.shields.io/badge/Telegram-@cuda8-26A5E4?logo=telegram)](https://t.me/cuda8) 
 
 ---
 
@@ -919,8 +918,10 @@ Ready-to-run programs: BW.exe (for x64) and BW (for Linux)
 
 ## Compilation
 
-### ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)  
-### Requirements: [CUDA Toolkit `CUDA 13.3`](https://developer.nvidia.com/cuda-13-3-0-download-archive?target_os=Linux) recommended for RTX 4090 / 5090  
+### [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://t.me/cuda8) [![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://t.me/cuda8) [![CUDA 13.3](https://img.shields.io/badge/CUDA-13.3-76B900?style=for-the-badge&logo=nvidia)](https://t.me/cuda8) [![Makefile](https://img.shields.io/badge/Makefile-064F8C?style=flat&logo=cmake&logoColor=white)](https://t.me/cuda8)
+
+
+#### Requirements: [CUDA Toolkit `CUDA 13.3`](https://developer.nvidia.com/cuda-13-3-0-download-archive?target_os=Linux) recommended for RTX 4090 / 5090  
 #### Build:  
 
 ```
@@ -941,19 +942,27 @@ make
 > sm_89 (Ada Lovelace): RTX 4060–4090, L4, L40, L40S, RTX 4000–6000 Ada  
 > sm_120 (Blackwell): RTX 5060–5090, RTX PRO Blackwell  
 
+---
+
 * **Vast.ai Setup:**
   * Template / Image: `nvidia/cuda:13.3.0-devel-ubuntu20.04`
   * Launch Type: `Jupyter` or `SSH`
 
-#### ![Windows](https://img.shields.io/badge/Windows_11-0078d4?style=for-the-badge&logo=windows-11&logoColor=white) ![VS 2022](https://img.shields.io/badge/Visual_Studio%202022-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white)  ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+---
+
+#### [![Windows](https://img.shields.io/badge/Windows_11-0078d4?style=for-the-badge&logo=windows-11&logoColor=white)](https://t.me/cuda8)  [![VS 2022](https://img.shields.io/badge/Visual_Studio%202022-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white)](https://t.me/cuda8)  [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://t.me/cuda8) [![CUDA 13.3](https://img.shields.io/badge/CUDA-13.3-76B900?style=for-the-badge&logo=nvidia)](https://t.me/cuda8)
 ### Requirements: Visual Studio 2022 + CUDA 13.3
 
 Install Visual Studio 2022 community: [VS2022](https://learn.microsoft.com/en-us/visualstudio/install/install-visual-studio?view=vs-2022) click the big Download button
 
-Install Nvidia CUDA 13.3: [CUDA 13.4](https://developer.nvidia.com/cuda-13-3-0-download-archive)  
+Install Nvidia CUDA 13.3: [CUDA 13.3](https://developer.nvidia.com/cuda-13-3-0-download-archive)  
 choose Windows version, exe(local), install...
 
 Install [OpenSSL](https://slproweb.com/products/Win32OpenSSL.html) Win64 OpenSSL v4.1.0 EXE | MSI or a newer version
 
 Run `BW.sln` solution files and build in `x64 Release` mode.
+
+---
+
+
 

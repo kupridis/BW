@@ -201,6 +201,8 @@ BW.exe -a adr.bin -minikeys -mode 5 -part 14
 # 🧠 Rapid character generation  
 Various languages ​​with incrementing  
 Required symbols, special characters, digits, and hieroglyphs in the file, each on a new line  
+<img width="1600" height="891" alt="Untitled" src="https://github.com/user-attachments/assets/0ac8edeb-82af-459b-946f-a3a5549d2519" />
+<br>
 
 `
 BW.exe -a adr.bin -words alphabet.txt

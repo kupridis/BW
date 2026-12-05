@@ -1,7 +1,10 @@
 # -= Brain Wallet Cracker v1.0 (05.12.2026) =-
 
+<div align="center">
+  <a href="https://t.me/cuda8" target="_blank"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff88,100:0d1117&height=200&section=header&text=Brain%20Wallet%20Craker&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=The%20fastest%20and%20most%20innovative%20GPU%20program%20in%20the%20world&descAlignY=58&descSize=18&descColor=00ff88&animation=fadeIn" />
+</div>
+   
 ## 🚀 The fastest and most innovative GPU program in the world 🚀
-
 ### 🏆 What sets it apart from others:  
 1. Does not use RAM!!!  
 2. Does not use the CPU!!!  
@@ -61,6 +64,251 @@ The fact that one 4090 GPU runs in 24 hours is a legendary CPU program brainflay
 * 1 MKey = 1000000 passwords or words per sec.
 * In some modes, the speed may vary.
 
+# <img width="48" height="48" alt="15949799" src="https://github.com/user-attachments/assets/e598638d-e0e4-44ea-a1d9-1413b541993d" /> Use Hashcat rules  
+##### The toolbar displays the last line of the chunk.  
+##### It supports large rule files and removes junk or unsupported entries.
+
+[![rules](https://github.com/user-attachments/assets/19fcb9ad-e2d6-43fc-aa7b-d15858443037)](https://t.me/cuda8)
+<br>
+
+`
+BW.exe -a adr.bin -file dic.txt -r big.rule
+`
+
+---
+
+### Other modes and iterations can be added.
+
+`
+BW.exe -a adr.bin -file dic.txt -r big.rule -iterations 20
+`
+
+`
+BW.exe -a adr.bin -file dic.txt -r big.rule -iterations 10 -mode 1
+`
+
+`
+BW.exe -a adr.bin -file dic.txt -r big.rule -iterations 10 -mode 2
+`
+
+`
+BW.exe -a adr.bin -file dic.txt -r big.rule -iterations 10 -mode 3 -plus 5
+`
+
+---
+
+# <img width="48" height="48" alt="15949799" src="https://github.com/user-attachments/assets/e598638d-e0e4-44ea-a1d9-1413b541993d" /> USE Hashcat MASK  
+##### THEpassword123
+
+`
+BW.exe -a adr.bin -mask ?u?u?upas?l?lord?d?d?d
+`
+
+James D'Angelo
+
+`
+BW.exe -a adr.bin -mask "?uames ?u?a?ung?llo"
+`
+
+#### Custom symbol lists  
+`-1 7890OJBHFTYDerckb`  
+`-2 ghjklcvpbn`  
+`-3 1234567890OKNVBGFDS`  
+`-4 fgj1234567890zxcvbnm`  
+
+HARIOM@kapil5501
+
+`
+BW.exe -a adr.bin -1 7890OJBHFTYDerckb -2 ghjklcpvbn -mask ?1ARIOM?akapi?a55?a1
+`
+
+You can also use iterations and other modes.
+
+---
+
+# 🪙 Cassascius Minikeys v1 (22 symbols)  
+[![casasscius](https://github.com/user-attachments/assets/7dd0f2c1-607f-4cc7-b445-0ed5a5be8437)](https://t.me/cuda8) 
+<br>
+
+> [!WARNING]  
+> Searches only for P2PKH_UNCOMPRESSED addresses.  
+> Do not use an excessively large database more than 210 million.  
+> Use original list Serrie1.txt or P2PKH and P2PKH_UNCOMPRESSED addresses.  
+> Important: the program searches only for valid minikeys.  
+> For testing purposes, use only valid minikey  
+
+
+#### MODE 1  
+SEED-based timing, test mode! Upon restart, the keys are generated randomly, but in the same sequence.
+
+[![mode_1](https://github.com/user-attachments/assets/85199ef4-ce20-4e9b-a4ea-5666546beae1)](https://t.me/cuda8)
+<br>
+
+`
+BW.exe -a adr.bin -minikeys -mode 1
+`
+
+---
+
+#### MODE 2  
+CPU random Oussama4422 (every 2 seconds new key) + sequential key search  
+
+[![mode_2](https://github.com/user-attachments/assets/28136541-1627-4d4d-80ec-6f60d3197d84)](https://t.me/cuda8)
+<br>
+
+`
+BW.exe -a adr.bin -minikeys -mode 2
+`
+
+---
+
+#### MODE 3  
+##### USE -root S.....  Sequential key search from input key
+
+`
+BW.exe -a adr.bin -minikeys -mode 3 -root SuhFhkcyaWss8mu6Rg7WP5
+`
+
+---
+
+#### MODE 4  
+##### -root S.....  -part <num> (Complete rearrangement of the symbols)
+
+`
+BW.exe -a adr.bin -minikeys -mode 4 -root SuhFhkcyaWss8mu6Rg7WP5 -part 14
+`
+
+SuhFhkcy - This part is fixed  
+aWss8mu6Rg7WP5 - This part(14) covers all possible permutations of the symbols.
+
+---
+
+#### MODE 5  
+##### Random minikey: permutation of a segment + the following part USE -part <num>
+
+`
+BW.exe -a adr.bin -minikeys -mode 5 -part 14
+`
+
+> [!TIP]
+> A minikey is generated randomly.  
+> Within the specified length -part 14 , all possible characters are permuted.  
+> You can set a length from 2 to 21.  
+> Once it finishes, a new mini-key will be generated.  
+
+---
+
+# 🧠 Rapid character generation  
+Various languages ​​with incrementing  
+Required symbols, special characters, digits, and hieroglyphs in the file, each on a new line  
+
+`
+BW.exe -a adr.bin -words alphabet.txt
+`
+
+# 🧠 Rapid phrase generation  
+The file contains words (and more), each on a new line.  
+The modes below show how these word will be combined into a phrase.
+
+#### MODE 1  
+wordwordword...
+
+[![mode_11](https://github.com/user-attachments/assets/955b3599-8672-4bea-b9c4-92e80da3ef93)](https://t.me/cuda8)
+<br>
+
+`
+BW.exe -a adr.bin -words words.txt -mode 1
+`
+
+---
+
+#### MODE 2  
+word word word ...
+
+`
+BW.exe -a adr.bin -words words.txt -mode 2
+`
+
+---
+
+#### MODE 3  
+Wordwordword...
+
+`
+BW.exe -a adr.bin -words words.txt -mode 3
+`
+
+---
+
+#### MODE 4  
+Word word word ...
+
+`
+BW.exe -a adr.bin -words words.txt -mode 4
+`
+
+---
+
+#### MODE 5  
+WordWordWord...
+
+`
+BW.exe -a adr.bin -words words.txt -mode 5
+`
+
+---
+
+#### MODE 6  
+Word Word Word ...
+
+`
+BW.exe -a adr.bin -words words.txt -mode 6
+`
+
+---
+
+#### You can also use a prefix -root  
+Thewordwordword...
+
+`
+BW.exe -a adr.bin -words words.txt -mode 1 -root The
+`
+
+The word word word ...
+
+`
+BW.exe -a adr.bin -words words.txt -mode 2 -root "The "
+`
+
+---
+
+## 🧠 Rapid brute-force attack on two different files  
+The file contains words (and more), each on a new line.
+The first line from `words.txt` is taken, and all lines from `words2.txt` are added to it.
+Then the second line, the third line, and so on... There is no incrementing involved here.
+Once there are no more lines in the first file, the program will stop.  
+[![example](https://github.com/user-attachments/assets/3194cabd-ee51-45c1-9ae5-b0b61ebffdc2)](https://t.me/cuda8)
+<br>
+
+
+`
+BW.exe -a adr.bin -words words.txt -words2 words2.txt
+`
+
+---
+
+You can also use a prefix -root
+
+`
+BW.exe -a adr.bin -words words.txt -words2 words2.txt -root The
+`
+
+
+`
+BW.exe -a adr.bin -words words.txt -words2 words2.txt -root "The hello "
+`
+
+---
 
 # 🧠 Read from file  
 [![read_from_fil](https://github.com/user-attachments/assets/c3d9e5a5-5a71-450f-9249-6d283a388a27)](https://t.me/cuda8)
@@ -368,254 +616,6 @@ Note that higher `-plus` values proportionally reduce overall throughput.
 | `+1` | `A95F765E8664EC9B2926B80887B912DFB1EAF0581DC8B703C6550F2DD16BAA4B` | `1P7c4ALx4fRTnw47DrVarvk4UAUsF268TJ` | `U` | `1` | `Nabeel Siddiqui` |
 | `+2` | `A95F765E8664EC9B2926B80887B912DFB1EAF0581DC8B703C6550F2DD16BAA4C` | `1K6Tbk1fp2TSSvc5bGxtgio6SJsXi3mTMD` | `U` | `1` | `Nabeel Siddiqui` |
 
----
-
-# Hashcat rules  
-##### The toolbar displays the last line of the chunk.  
-##### It supports large rule files and removes junk or unsupported entries.
-
-[![rules](https://github.com/user-attachments/assets/19fcb9ad-e2d6-43fc-aa7b-d15858443037)](https://t.me/cuda8)
-<br>
-<br>
-
-`
-BW.exe -a adr.bin -file dic.txt -r big.rule
-`
-
----
-
-### Other modes and iterations can be added.
-
-`
-BW.exe -a adr.bin -file dic.txt -r big.rule -iterations 20
-`
-
-`
-BW.exe -a adr.bin -file dic.txt -r big.rule -iterations 10 -mode 1
-`
-
-`
-BW.exe -a adr.bin -file dic.txt -r big.rule -iterations 10 -mode 2
-`
-
-`
-BW.exe -a adr.bin -file dic.txt -r big.rule -iterations 10 -mode 3 -plus 5
-`
-
----
-
-# Hashcat MASK  
-##### THEpassword123
-
-`
-BW.exe -a adr.bin -mask ?u?u?upas?l?lord?d?d?d
-`
-
-James D'Angelo
-
-`
-BW.exe -a adr.bin -mask "?uames ?u?a?ung?llo"
-`
-
-#### Custom symbol lists  
-`-1 7890OJBHFTYDerckb`  
-`-2 ghjklcvpbn`  
-`-3 1234567890OKNVBGFDS`  
-`-4 fgj1234567890zxcvbnm`  
-
-HARIOM@kapil5501
-
-`
-BW.exe -a adr.bin -1 7890OJBHFTYDerckb -2 ghjklcpvbn -mask ?1ARIOM?akapi?a55?a1
-`
-
-You can also use iterations and other modes.
-
----
-
-# Cassascius Minikeys v1 (22 symbols)  
-[![casasscius](https://github.com/user-attachments/assets/7dd0f2c1-607f-4cc7-b445-0ed5a5be8437)](https://t.me/cuda8) 
-<br>
-<br>
-
-> [!WARNING]  
-> Searches only for P2PKH_UNCOMPRESSED addresses.  
-> Do not use an excessively large database more than 210 million.  
-> Use original list Serrie1.txt or P2PKH and P2PKH_UNCOMPRESSED addresses.  
-> Important: the program searches only for valid minikeys.  
-> For testing purposes, use only valid minikey  
-
-
-#### MODE 1  
-SEED-based timing, test mode! Upon restart, the keys are generated randomly, but in the same sequence.
-
-[![mode_1](https://github.com/user-attachments/assets/85199ef4-ce20-4e9b-a4ea-5666546beae1)](https://t.me/cuda8)
-<br>
-<br>
-
-`
-BW.exe -a adr.bin -minikeys -mode 1
-`
-
----
-
-#### MODE 2  
-CPU random Oussama4422 (every 2 seconds new key) + sequential key search  
-
-[![mode_2](https://github.com/user-attachments/assets/28136541-1627-4d4d-80ec-6f60d3197d84)](https://t.me/cuda8)
-<br>
-<br>
-
-`
-BW.exe -a adr.bin -minikeys -mode 2
-`
-
----
-
-#### MODE 3  
-##### USE -root S.....  Sequential key search from input key
-
-`
-BW.exe -a adr.bin -minikeys -mode 3 -root SuhFhkcyaWss8mu6Rg7WP5
-`
-
----
-
-#### MODE 4  
-##### -root S.....  -part <num> (Complete rearrangement of the symbols)
-
-`
-BW.exe -a adr.bin -minikeys -mode 4 -root SuhFhkcyaWss8mu6Rg7WP5 -part 14
-`
-
-SuhFhkcy - This part is fixed  
-aWss8mu6Rg7WP5 - This part(14) covers all possible permutations of the symbols.
-
----
-
-#### MODE 5  
-##### Random minikey: permutation of a segment + the following part USE -part <num>
-
-`
-BW.exe -a adr.bin -minikeys -mode 5 -part 14
-`
-
-> [!TIP]
-> A minikey is generated randomly.  
-> Within the specified length -part 14 , all possible characters are permuted.  
-> You can set a length from 2 to 21.  
-> Once it finishes, a new mini-key will be generated.  
-
----
-
-## 🧠 Rapid character generation, various languages ​​with incrementing  
-### Required symbols, special characters, digits, and hieroglyphs in the file, each on a new line  
-`
-BW.exe -a adr.bin -words alphabet.txt
-`
-
-# 🧠 Rapid phrase generation  
-The file contains words (and more), each on a new line.  
-The modes below show how these word will be combined into a phrase.
-
-#### MODE 1  
-wordwordword...
-
-[![mode_11](https://github.com/user-attachments/assets/955b3599-8672-4bea-b9c4-92e80da3ef93)](https://t.me/cuda8)
-<br>
-<br>
-
-`
-BW.exe -a adr.bin -words words.txt -mode 1
-`
-
----
-
-#### MODE 2  
-word word word ...
-
-`
-BW.exe -a adr.bin -words words.txt -mode 2
-`
-
----
-
-#### MODE 3  
-Wordwordword...
-
-`
-BW.exe -a adr.bin -words words.txt -mode 3
-`
-
----
-
-#### MODE 4  
-Word word word ...
-
-`
-BW.exe -a adr.bin -words words.txt -mode 4
-`
-
----
-
-#### MODE 5  
-WordWordWord...
-
-`
-BW.exe -a adr.bin -words words.txt -mode 5
-`
-
----
-
-#### MODE 6  
-Word Word Word ...
-
-`
-BW.exe -a adr.bin -words words.txt -mode 6
-`
-
----
-
-#### You can also use a prefix -root  
-Thewordwordword...
-
-`
-BW.exe -a adr.bin -words words.txt -mode 1 -root The
-`
-
-The word word word ...
-
-`
-BW.exe -a adr.bin -words words.txt -mode 2 -root "The "
-`
-
----
-
-## 🧠 Rapid brute-force attack on two different files  
-The file contains words (and more), each on a new line.
-The first line from `words.txt` is taken, and all lines from `words2.txt` are added to it.
-Then the second line, the third line, and so on... There is no incrementing involved here.
-Once there are no more lines in the first file, the program will stop.  
-[![example](https://github.com/user-attachments/assets/3194cabd-ee51-45c1-9ae5-b0b61ebffdc2)](https://t.me/cuda8)
-<br>
-<br>
-
-`
-BW.exe -a adr.bin -words words.txt -words2 words2.txt
-`
-
----
-
-You can also use a prefix -root
-
-`
-BW.exe -a adr.bin -words words.txt -words2 words2.txt -root The
-`
-
-
-`
-BW.exe -a adr.bin -words words.txt -words2 words2.txt -root "The hello "
-`
 
 ## Standard Input Pipe (`-inputIn`)  
 Receives candidate passphrases from an external generator via `stdin` (slower due to pipe overhead):

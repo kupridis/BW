@@ -98,7 +98,26 @@ BW.exe -a adr.bin -file dic.txt -r big.rule -iterations 10 -mode 3 -plus 5
 ---
 
 # <img width="48" height="48" alt="15949799" src="https://github.com/user-attachments/assets/e598638d-e0e4-44ea-a1d9-1413b541993d" /> USE Hashcat MASK  
-##### THEpassword123
+### Built-in charsets
+```
+?l = abcdefghijklmnopqrstuvwxyz
+?u = ABCDEFGHIJKLMNOPQRSTUVWXYZ
+?d = 0123456789
+?h = 0123456789abcdef
+?H = 0123456789ABCDEF
+?s = <<space>>!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~
+?a = ?l?u?d?s
+?b = 0x00 - 0xff
+```
+### Custom charsets ex. 
+```
+-1 7890OJBHFTYDerckb 
+-2 ghjklcvpbn
+-3 1234567890OKNVBGFDS
+-4 fgj1234567890zxcvbnm
+```
+
+THEpassword123
 
 `
 BW.exe -a adr.bin -mask ?u?u?upas?l?lord?d?d?d
@@ -110,19 +129,17 @@ James D'Angelo
 BW.exe -a adr.bin -mask "?uames ?u?a?ung?llo"
 `
 
-#### Custom symbol lists  
-`-1 7890OJBHFTYDerckb`  
-`-2 ghjklcvpbn`  
-`-3 1234567890OKNVBGFDS`  
-`-4 fgj1234567890zxcvbnm`  
-
-HARIOM@kapil5501
+HARIOM@kapil5501 - 1PVhcfAC6LiU5B3rmGQnCic2Nxwv7dpCxK  
+<img width="1610" height="986" alt="Untitled" src="https://github.com/user-attachments/assets/08234e72-4f2e-449b-a0f8-b02121b8304f" />
+<br>
 
 `
-BW.exe -a adr.bin -1 7890OJBHFTYDerckb -2 ghjklcpvbn -mask ?1ARIOM?akapi?a55?a1
+BW.exe -a adr.bin -1 7890OJBHFTYDerckb -2 ghjkl1234567890!@$cpMvbn -mask ?1ARIO?2@kapil?a?a?a?a
 `
 
-You can also use iterations and other modes.
+
+> [!NOTE]  
+> You can also use iterations and plus modes.
 
 ---
 

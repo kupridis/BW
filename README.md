@@ -772,16 +772,6 @@ If the previous mode was "random," the process will restart using the same param
 
 ---
 
-**Why did the program freeze at startup?**
-
-The program runs only the very first time.  
-She didn't hang up! Program start 4090 -bits 24 (12 min.)  
-The program creates tables and downloads to the device and save eclum_24.bin  
-One card requires 5 GB or more of RAM to work.  
-The consumption depends on the size of the table (-bits) and the size of the address file.
-
----
-
 **What address formats can be uploaded?**
 
 BTC bc.., 3.., 1.., in a text file from a new line  
@@ -790,9 +780,7 @@ BTC bc.., 3.., 1.., in a text file from a new line
 
 **How to continue searching after stopping the program?**
 
-The program saves the position in fileStatus.txt  
 You can start from any position by specifying `-suffix 94534567`  
-For convenience, the file contains ready-to-use commands to continue.
 
 ---
 
@@ -838,8 +826,8 @@ ALL FOUNDS brain wallet [**Download**](https://github.com/kupridis/BW/blob/main/
 
 **Multigpu program?**
 
-The program is NOT multigpu. For each card, indicate your id  
-`-d` 0 or `-d 1` ... `-d 11`
+The program is NOT multigpu.  
+For each card, indicate your id `-d 0` or `-d 1` ... `-d 11`
 
 ---
 
@@ -863,13 +851,6 @@ There are no issues with 32 GB cards.
 **Does the program require an internet connection?**
 
 No, the program is looking for the key offline.
-
----
-
-**The program is sold with source code?**
-
-Yes, the program is sold with original source code v1.0 and instructions  
-For linux Makefile, for Win VS2019 files.
 
 ---
 

@@ -10,9 +10,11 @@
 5. Automatic creation of a binary hash160 database from a text-based address database.  
 6. Intelligent identification of BTC address types based on their hash160.  
 7. A user-friendly, intuitive interface, including a toolbar.  
-8. Source code, VS2022 project files, and a Makefile (for Linux) are included.  
-9. Many modes operate using registers and L1/L2 cache, ensuring high speed.  
-10. Supports very long phrases of up to 250 characters, as well as various languages  
+8. Source code, VS2022 project files, and a Makefile (for Linux) are included.
+9. Ready-to-use programs for Windows and Linux. Ready-to-use binary address databases.
+10. Many modes operate using registers and L1/L2 cache, ensuring high speed.  
+11. Supports very long phrases of up to 250 characters, as well as various languages
+12. Unique search modes. This is a program that finds things!
 
 [![Windows](https://img.shields.io/badge/Windows_11-0078d4?style=for-the-badge&logo=windows-11&logoColor=white)](https://t.me/cuda8)  [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://t.me/cuda8) [![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://t.me/cuda8) [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://t.me/cuda8) [![VS 2022](https://img.shields.io/badge/Visual_Studio%202022-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white)](https://t.me/cuda8) [![CUDA 13.3](https://img.shields.io/badge/CUDA-13.3-76B900?style=for-the-badge&logo=nvidia)](https://t.me/cuda8)
 

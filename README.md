@@ -77,26 +77,6 @@ BW.exe -a adr.bin -file dic.txt -r big.rule
 
 ---
 
-### Other modes and iterations can be added.
-
-`
-BW.exe -a adr.bin -file dic.txt -r big.rule -iterations 20
-`
-
-`
-BW.exe -a adr.bin -file dic.txt -r big.rule -iterations 10 -mode 1
-`
-
-`
-BW.exe -a adr.bin -file dic.txt -r big.rule -iterations 10 -mode 2
-`
-
-`
-BW.exe -a adr.bin -file dic.txt -r big.rule -iterations 10 -mode 3 -plus 5
-`
-
----
-
 # <img width="48" height="48" alt="15949799" src="https://github.com/user-attachments/assets/e598638d-e0e4-44ea-a1d9-1413b541993d" /> USE Hashcat MASK  
 ### Built-in charsets
 ```

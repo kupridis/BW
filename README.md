@@ -75,6 +75,10 @@ The fact that one 4090 GPU runs in 24 hours is a legendary CPU program brainflay
 BW.exe -a adr.bin -file dic.txt -r big.rule
 `
 
+> [!NOTE]  
+> You can also use -iterations num  
+> You can also use -mode 1,2,3,11,22,33
+
 ---
 
 # <img width="48" height="48" alt="15949799" src="https://github.com/user-attachments/assets/e598638d-e0e4-44ea-a1d9-1413b541993d" /> USE Hashcat MASK  

@@ -1,10 +1,31 @@
-# -= Brain Wallet Cracker v1.0 (05.12.2026) =-
+# -= Brain Wallet Cracker v2.0 (12.12.2026) =-
 
 <div align="center">
-  <a href="https://t.me/cuda8" target="_blank"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff88,100:0d1117&height=200&section=header&text=Brain%20Wallet%20Craker&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=The%20fastest%20and%20most%20innovative%20GPU%20program%20in%20the%20world&descAlignY=58&descSize=18&descColor=00ff88&animation=fadeIn" />
+  <a href="https://t.me/cuda8" target="_blank"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff88,100:0d1117&height=200&section=header&text=Brain%20Wallet%20Craker&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=The%20fastest%20and%20most%20innovative%20Multi-GPU%20program%20in%20the%20world&descAlignY=58&descSize=18&descColor=00ff88&animation=fadeIn" />
 </div>
-   
-## 🚀 The fastest and most innovative GPU program in the world 🚀
+
+## 🚀 The fastest and most innovative Multi-GPU program in the world 🚀
+
+## What’s new in BW v2.0
+1. Multi-GPU support – each card processes its own chunk.  
+2. In mask mode, it now finds the uncompressed address. The string for the detected combination has been fixed (previously it was -1).  
+3. A check has been added to the rules to detect cases where identical results are produced by different rules.  
+4. Code optimization for rules. Added support for complex M-type rules in hashcat that utilize memory. Significant increase in speed.  
+5. A "ETA" indicator for the task has been added to many modes.  
+6. The speed of reading passwords from a file has been increased: it went from 4–8M to 45–90M.  
+7. Fixed the string-writing process for FOUND.txt; it now correctly records all languages.  
+8. Resuming the search is now supported in many modes via Continuation.bat or Continuation.sh (no chmod required)  
+9. When resuming, line skipping is accelerated 100-fold. Useful for massive files.  
+10. For easier importing, private keys in HEX format have been replaced with WIF format.  
+11. New search modes 110, 111, 112, 113, 114, 115, and 116 have been added.  
+12. -f folder_name The program will read all files in the folder and all subfolders, line by line. It supports resuming a search.  
+13. Fixed the makefile — the program no longer requests CUDA libraries after compilation. Numerous minor improvements  
+14. -i dedupKey enabled (duplicate findings will be skipped within a single run).  
+-i adr.txt - addresses listed in this file will be ignored in the findings.   
+You can also specify -i FOUND.txt the program will then identify addresses embedded within longer strings.  
+This is useful for those searching through history or using specific rules, ensuring that only unique findings are returned.  
+When duplicate findings occur constantly—potentially reaching hundreds of thousands—the processing speed may decrease.  
+
 ### 🏆 What sets it apart from others:  
 1. Does not use RAM!!!  
 2. Does not use the CPU!!!  
@@ -65,10 +86,8 @@ The fact that one 4090 GPU runs in 24 hours is a legendary CPU program brainflay
 * In some modes, the speed may vary.
 
 # <img width="48" height="48" alt="15949799" src="https://github.com/user-attachments/assets/e598638d-e0e4-44ea-a1d9-1413b541993d" /> Use Hashcat rules  
-##### The toolbar displays the last line of the chunk.  
-##### It supports large rule files and removes junk or unsupported entries.
 
-[![rules](https://github.com/user-attachments/assets/19fcb9ad-e2d6-43fc-aa7b-d15858443037)](https://t.me/cuda8)
+[![rules](https://github.com/user-attachments/assets/99dcfc63-28c7-462d-9b25-9fd7aeb2e4d7)](https://t.me/cuda8)
 <br>
 
 `
@@ -77,11 +96,14 @@ BW.exe -a adr.bin -file dic.txt -r big.rule
 
 > [!NOTE]  
 > You can also use -iterations num  
-> You can also use -mode 1,2,3,11,22,33
+> You can also use -mode 1, 2, 3, 11, 22, 33  
+> The toolbar displays the last line of the chunk. 
 
 ---
 
 # <img width="48" height="48" alt="15949799" src="https://github.com/user-attachments/assets/e598638d-e0e4-44ea-a1d9-1413b541993d" /> USE Hashcat MASK  
+<img width="1358" height="1061" alt="mask" src="https://github.com/user-attachments/assets/c1832be2-f8fc-42e0-8e86-6788049baabd" />
+
 ### Built-in charsets
 ```
 ?l = abcdefghijklmnopqrstuvwxyz
@@ -113,17 +135,9 @@ James D'Angelo
 BW.exe -a adr.bin -mask "?uames ?u?a?ung?llo"
 `
 
-HARIOM@kapil5501 - 1PVhcfAC6LiU5B3rmGQnCic2Nxwv7dpCxK  
-<img width="1610" height="986" alt="Untitled" src="https://github.com/user-attachments/assets/08234e72-4f2e-449b-a0f8-b02121b8304f" />
-<br>
-
-`
-BW.exe -a adr.bin -1 7890OJBHFTYDerckb -2 ghjkl1234567890!@$cpMvbn -mask ?1ARIO?2@kapil?a?a?a?a
-`
-
-
 > [!NOTE]  
-> You can also use iterations and plus modes.
+> You can also use -iterations num  
+> You can also use -mode 1, 2, 3, 11, 22, 33
 
 ---
 
@@ -186,6 +200,7 @@ aWss8mu6Rg7WP5 - This part(14) covers all possible permutations of the symbols.
 
 #### MODE 5  
 ##### Random minikey: permutation of a segment + the following part USE -part <num>
+<img width="1493" height="878" alt="mini5" src="https://github.com/user-attachments/assets/b10419f9-4f2a-4b7f-b9b3-e594a70aec52" />
 
 `
 BW.exe -a adr.bin -minikeys -mode 5 -part 14
@@ -216,7 +231,7 @@ The modes below show how these word will be combined into a phrase.
 #### MODE 1  
 wordwordword...
 
-[![mode_11](https://github.com/user-attachments/assets/955b3599-8672-4bea-b9c4-92e80da3ef93)](https://t.me/cuda8)
+[![mode_11](https://github.com/user-attachments/assets/6477ee12-f23d-4fc9-9f46-1d201e64e21e)](https://t.me/cuda8)
 <br>
 
 `
@@ -290,7 +305,7 @@ The file contains words (and more), each on a new line.
 The first line from `words.txt` is taken, and all lines from `words2.txt` are added to it.  
 Then the second line, the third line, and so on... There is no incrementing involved here.  
 Once there are no more lines in the first file, the program will stop.  
-[![example](https://github.com/user-attachments/assets/3194cabd-ee51-45c1-9ae5-b0b61ebffdc2)](https://t.me/cuda8)
+[![example](https://github.com/user-attachments/assets/52023cfb-f7ad-4387-a800-845ca86830da)](https://t.me/cuda8)
 <br>
 
 `
@@ -540,6 +555,79 @@ BW.exe -a adr.bin -file dic.txt -mode 109
 
 ---
 
+#### MODE 110  
+STR -> Sha256 -> PUB 04+X+Y = 2 privkey(x,y) | PUB 04+X+Y -> sha256 = privkey3 | PUB 02/03+X -> sha256 = privkey4
+
+`
+BW.exe -a adr.bin -file dic.txt -mode 110
+`
+
+---
+
+
+#### MODE 111  
+STR -> Sha256 -> PubKey -> 4 address types -> 4 linear chains of -iterations  
+The -iterations <num> option can be used for next adr to sha256
+
+`
+BW.exe -a adr.bin -file dic.txt -mode 111
+`
+
+---
+
+
+#### MODE 112  
+STR -> sha256 -> PubKey -> 3 types of Hash160 (20 bytes) -> Sha256 -> 3 privkey  
+The -iterations <num> option can be used for next Hash160 to sha256
+
+`
+BW.exe -a adr.bin -file dic.txt -mode 112
+`
+
+---
+
+
+#### MODE 113  
+STR -> SHA-512 = 2 privkey, 64 bytes -> sha256 = privkey3
+
+`
+BW.exe -a adr.bin -file dic.txt -mode 113
+`
+
+---
+
+
+#### MODE 114  
+STR -> Sha256 = two WIF private keys (C and U) -> sha256 = 2 privkey
+
+`
+BW.exe -a adr.bin -file dic.txt -mode 114
+`
+
+---
+
+
+#### MODE 115  
+STR -> Sha256 = two WIF private keys (K-L and 5) -> sha256
+The -iterations <num> option can be used for next WIF to sha256
+
+`
+BW.exe -a adr.bin -file dic.txt -mode 115
+`
+
+---
+
+
+#### MODE 116  
+Reads 64-character hex private keys from a file.  
+The -iterations <num> option can be used for sha256.
+
+`
+BW.exe -a adr.bin -file private_keys_hex.txt -mode 116
+`
+
+---
+
 ## Deterministic Wallets & Hardened KDFs  
 ### MODE 123  
 ##### Electrum v1 (Legacy Deterministic Wallet):* 1. Key stretching (-iterations 100000):  
@@ -647,47 +735,76 @@ Additionally, you can use:
 # 📜 List of CMD arguments
 
 ```
--suffix     <num> o combination to start from (or continuing) -suffix 0
--d          <num> of the required GPU -d 0 or -d 1 ... -d 11
--words      File.txt in which letters or words are on new lines
--words2     File2.txt in which letters or words are on new lines
--mode       <num> selection of operating mode
--plus       <num> Specify how much we will add to the private key (+1)
--o          File for saving the result (default is FOUND.txt)
--bits       <num> of bits to generate table 8, 16, 20, 24
--fstatus    File name status save tvery 30s. (default WIN Continuation.bat or linux Continuation.sh)
--a          File.bin or list.txt of addresses BTC in a text file from a new line
--r          File.rule hashcat rules list
--file       File.txt for reading phrases from a file
--inputIn    Receive a stream of phrases from an external generator
--iterations <num> of iterations SHA256
--root       text fixed left part in generation or fixed part minikey
--mask       like in hashcat ?da?lss?uor?a
--1          Insert your own list of characters before -mask
--2          Insert your own list of characters before -mask
--3          Insert your own list of characters before -mask
--4          Insert your own list of characters before -mask
--minikeys   Search mode: Casascius minikeys v1 (22 characters)
--part       <num> the length of a part minikey
--b          <num> of GPU blocks (default set automatically)
--t          <num> of GPU cores (default set automatically)
--warp       Scrypt Brainwallet (N=16384, r=8, p=1)
--warp2      WarpWallet (Scrypt N=262144 XOR PBKDF2 c=65536)
+-= Brain Wallet Cracker v2.0 (12.12.2026) t.me/cuda8 or @phrutis =-
+
+ General & Input Options:
+   -a <file>          File.bin or list.txt of BTC addresses (one per line)
+   -file <file>       File.txt for reading phrases from a file
+   -f <folder>        The name of the folder containing the text files
+   -words <file>      File.txt with letters or words on new lines
+   -words2 <file>     File2.txt with letters or words on new lines
+   -inputIn           Receive a stream of phrases from an external generator
+   -r <file>          File.rule hashcat rules list
+   -i                 Activating the Finds Deduplication Mode
+   -i <file>          List of addresses to ignore, one per line or use FOUND.txt.
+   -o <file>          Output file for saving results (default: FOUND.txt)
+   -suffix <num>      Combination/line to start or resume from (e.g. -suffix 0)
+
+ Generation & Mask Options:
+   -mode <num>        Selection of operating mode (1..7, 11..55, 101..114, 123)
+   -iterations <num>  Number of iterations (SHA256 / PBKDF2 / Chains)
+   -plus <num>        Specify how much to add to the private key (+1)
+   -root <text>       Fixed left part in generation or fixed part of minikey
+   -mask <pattern>    Hashcat-style mask (e.g. ?da?lss?uor?a)
+   -1 .. -4 <chars>   Insert custom character sets for -mask (?1, ?2, ?3, ?4)
+   -minikeys          Search mode: Casascius minikeys v1 (22 characters)
+   -part <num>        Length of a part minikey
+   -warp              Scrypt Brainwallet (N=16384, r=8, p=1)
+   -warp2             WarpWallet (Scrypt N=262144 XOR PBKDF2 c=65536)
+
+ GPU & Performance Options:
+   -d <num>           Select GPU device ID (-d 0, -d 1 or -d 1,5,8,9,11)
+   -b <num>           Number of GPU blocks (default: auto)
+   -t <num>           Number of GPU threads per block (default: auto)
+   -bits <num>        Number of bits to generate table (8, 16, 20, 24)
+
+ Examples:
+   BW.exe -a adr.bin -words file.txt -mode 1
+   BW.exe -a addresses.txt -minikeys -mode 5
+   BW.exe -a addresses.txt -words file.txt -words2 file2.txt
+   BW.exe -a addresses.bin -file phrases.txt -mode 111 -iterations 5
 ```
 
 # 🗣️ Frequently Asked Questions (FAQ)
 
-**Why doesn't the program support multi-GPU setups?**
+**How do I specify the required cards when launching?**
 
-A version with such support might be released a bit later.  
-All multi-GPU programs incur a performance drop of 25–27%.  
-In other words, if you run 4 cards separately—using flags like `-d 0`, `-d 1`, `-d 2`, and `-d 3`  
-—their combined speed will be higher than that of a multi-GPU program running 5 cards.  
-With 12 cards, you effectively lose the equivalent of 2–3 cards.  
-My advice: split the file according to the number of cards you have, and run the same task on each part separately.
+Specify the required items, separated by commas. Example: -d 0,1,5,6,7,11
 
 ---
 
+**What are the differences between Windows and Linux programs?**
+
+The core algorithms are the same. There may be some minor visual differences.  
+During testing, the Linux version of the program ran slightly faster.
+
+---
+
+**What is "-i ignore"?**
+
+When you perform a search against a historical database based on specific rules, the program may return 1,000,000 results within a few hours.  
+Out of these 1 million results, 980,000 will be duplicates—do you really need those?  
+Furthermore, as the program generates a large number of results, its performance slows down.  
+If you enable the `-i` flag, the program will return only unique results, excluding any duplicates within a single execution session.  
+Note that if you run the program again, it counts as a new session, and the program will then provide unique results relative to that second session.
+
+If you specify `-i adr.txt`, the program will add the addresses contained in that file to an "ignore list."  
+Consequently, any new results will be unique and free of duplicates.
+
+For convenience, you can use `-i FOUND.txt`;  
+the program will load the previously discovered addresses from that file and ensure that only unique results are returned.
+
+---
 **The program has consumed 4 GB of RAM!**
 
 It seems you’ve loaded a text-based database of BTC addresses.  
@@ -698,19 +815,22 @@ You can also download pre-made databases at t.me/cuda8
 
 ---
 
-**I started the program, and it’s been stuck for 12–15 minutes now!!!!**
+**I started the program, and it’s been stuck for 10–12 minutes now!!!!**
 
 Upon its first launch, the program generates a table of precomputed points on an elliptic curve.  
 This typically takes 12 minutes (or up to 20 minutes on a slower CPU).  
 Once the database is created, it will be saved as `eclum_24.bin`.  
 During subsequent launches, loading the existing table will take less than 1 second.  
+One table is generated for 12 cards, then loaded into each card in turn.
 
 ---
 
 **I can't get it to run with my 4GB or 8GB card.** 
 
 Use the `-bits 4` or `-bits 8` argument.  
-Use a standard address database with a positive balance.
+Use a standard address database with a positive balance.  
+Program support from RTX 20xx  
+For the GTX 1050, you need to compile the program with sn_61 using CUDA 11.7.
 
 ---
 
@@ -736,14 +856,6 @@ At low speeds, this happens very rarely—keep looking.
 
 Add symbols, characters, etc., to the dic.txt file, each on a new line.  
 -words dic.txt
-
----
-
-**When I launch a Linux program, get Segmentation fault (core dumped)**
-
-The program is compiled using the new CUDA 13.2 / 13.3.  
-1. [Update your graphics card driver](https://www.nvidia.com/en-us/drivers/)  
-2. Compile the program on your own PC; it will then use your specific version of CUDA.
 
 ---
 
@@ -778,12 +890,6 @@ If the previous mode was "random," the process will restart using the same param
 **What address formats can be uploaded?**
 
 BTC bc.., 3.., 1.., in a text file from a new line  
-
----
-
-**How to continue searching after stopping the program?**
-
-You can start from any position by specifying `-suffix 94534567`  
 
 ---
 
@@ -827,13 +933,6 @@ ALL FOUNDS brain wallet [**Download**](https://github.com/kupridis/BW/blob/main/
 
 ---
 
-**Multigpu program?**
-
-The program is NOT multigpu.  
-For each card, indicate your id `-d 0` or `-d 1` ... `-d 11`
-
----
-
 **Why does the program use a lot of RAM?**
 
 The program creates the necessary tables and stores them in memory -bits 24 = 5.6 GB RAM.  
@@ -854,24 +953,6 @@ There are no issues with 32 GB cards.
 **Does the program require an internet connection?**
 
 No, the program is looking for the key offline.
-
----
-
-**How to compile a program?**
-
-ubuntu 20.04 CUDA 11.7 (for RTX 4090 CUDA 13.3)  
-Run: `make`
-
-vast.ai  
-Template: cuda:13.3.0-devel-ubuntu20.04  
-
-Image: nvidia/cuda:13.3.0-devel-ubuntu20.04  
-
-Image CUDA version:  
-Incompatible images hidden  
-Launch Type: jupyter  
-
-Windows use VS2022 + install CUDA 13.3
 
 ---
 
@@ -908,7 +989,7 @@ SkK5VPtmTm3mQKYaJQFRZP - ok
 **In what modes is the program looking for?**
     
 She is looking for everyone at once.  
-Addresses 1 (uncompressed + compressed), addresses 3... and bc...
+Addresses 1.. (uncompressed + compressed), addresses 3... and bc...
 
 ---
 
@@ -937,20 +1018,6 @@ sudo apt-get update
 sudo apt-get -y install cuda-toolkit-13-3
 make
 ```
-
-> [!NOTE]  
-> The program takes slightly longer to compile because sm 75, 80, 86, 89, and 120 are defined.  
-> sm_75 (Turing): GTX 1650/1660, RTX 2060–2080 Ti, Quadro RTX, Tesla T4  
-> sm_80 (Ampere Data Center): NVIDIA A100, A30  
-> sm_86 (Ampere Consumer): RTX 3050–3090 Ti, A40, RTX A4000–A6000  
-> sm_89 (Ada Lovelace): RTX 4060–4090, L4, L40, L40S, RTX 4000–6000 Ada  
-> sm_120 (Blackwell): RTX 5060–5090, RTX PRO Blackwell  
-
----
-
-* **Vast.ai Setup:**
-  * Template / Image: `nvidia/cuda:13.3.0-devel-ubuntu20.04`
-  * Launch Type: `Jupyter` or `SSH`
 
 ---
 

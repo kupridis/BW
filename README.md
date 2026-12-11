@@ -472,7 +472,8 @@ BW.exe -a adr.bin -file dic.txt -mode 7
 ---
 
 ### Direct Encoding & Legacy Web Hashes 2010–2014 (101–108)  
-#### Modes without cyclic SHA-256 hashing that reproduce custom PHP/Python scripts and short-passphrase import methods from 2010–2014.
+#### Modes without cyclic SHA-256 hashing that reproduce custom PHP/Python scripts,  
+and short-passphrase import methods from 2010–2014.
 
 #### MODE 101  
 Direct Copy (Left-aligned / Zero-padded right):
@@ -703,9 +704,9 @@ Note that higher `-plus` values proportionally reduce overall throughput.
 
 | Offset | Private Key (HEX) | Address | Type | Iteration | Passphrase |
 | :---: | :--- | :--- | :--- | :---: | :--- |
-| Base | `A95F765E8664EC9B2926B80887B912DFB1EAF0581DC8B703C6550F2DD16BAA4A` | `1Q8JAgSjS2jzokCTABSfy3uPwDXD2QKCB2` | `U` | `1` | `Nabeel Siddiqui` |
-| `+1` | `A95F765E8664EC9B2926B80887B912DFB1EAF0581DC8B703C6550F2DD16BAA4B` | `1P7c4ALx4fRTnw47DrVarvk4UAUsF268TJ` | `U` | `1` | `Nabeel Siddiqui` |
-| `+2` | `A95F765E8664EC9B2926B80887B912DFB1EAF0581DC8B703C6550F2DD16BAA4C` | `1K6Tbk1fp2TSSvc5bGxtgio6SJsXi3mTMD` | `U` | `1` | `Nabeel Siddiqui` |
+| Base | `A95F7...16BAA4A` | `1Q8JAgSjS2jzokCTABSfy3uPwDXD2QKCB2` | `U` | `1` | `Nabeel Siddiqui` |
+| `+1` | `A95F7...16BAA4B` | `1P7c4ALx4fRTnw47DrVarvk4UAUsF268TJ` | `U` | `1` | `Nabeel Siddiqui` |
+| `+2` | `A95F7...16BAA4C` | `1K6Tbk1fp2TSSvc5bGxtgio6SJsXi3mTMD` | `U` | `1` | `Nabeel Siddiqui` |
 
 
 ## Standard Input Pipe (`-inputIn`)  

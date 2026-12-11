@@ -556,7 +556,8 @@ BW.exe -a adr.bin -file dic.txt -mode 109
 ---
 
 #### MODE 110  
-STR -> Sha256 -> PUB 04+X+Y = 2 privkey(x,y) | PUB 04+X+Y -> sha256 = privkey3 | PUB 02/03+X -> sha256 = privkey4
+STR -> Sha256 -> PUB 04+X+Y = 2 privkey(x,y) | PUB 04+X+Y -> sha256 = privkey3  
+| PUB 02/03+X -> sha256 = privkey4
 
 `
 BW.exe -a adr.bin -file dic.txt -mode 110
@@ -608,7 +609,7 @@ BW.exe -a adr.bin -file dic.txt -mode 114
 
 
 #### MODE 115  
-STR -> Sha256 = two WIF private keys (K-L and 5) -> sha256
+STR -> Sha256 = two WIF private keys (K-L and 5) -> sha256  
 The -iterations <num> option can be used for next WIF to sha256
 
 `

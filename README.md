@@ -97,7 +97,9 @@ BW.exe -a adr.bin -file dic.txt -r big.rule
 > [!NOTE]  
 > You can also use -iterations num  
 > You can also use -mode 1, 2, 3, 11, 22, 33  
-> The toolbar displays the last line of the chunk. 
+> The toolbar displays the last line of the chunk.  
+> Do not use a small dictionary; the speed will be slow.  
+> Use at least 1.3 million lines to fully load a single graphics card.
 
 ---
 

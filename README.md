@@ -935,23 +935,6 @@ ALL FOUNDS brain wallet [**Download**](https://github.com/kupridis/BW/blob/main/
 
 ---
 
-**Why does the program use a lot of RAM?**
-
-The program creates the necessary tables and stores them in memory -bits 24 = 5.6 GB RAM.  
-RAM is also used to store the address database and RIPEMD-160 hashes.
-
----
-
-**Unable to launch using the BTC history database.**  
-**The database contains only 1... P2PKH and P2PKH_UNCOMPRESSED addresses.**
-
-To fit this database onto a 24 GB card, specify `-bits 8` or `-bits 4`  
-The processing speed will be lower, but the program will be able to run using the history data.  
-There are no issues with 32 GB cards.  
-64 GB of RAM will not be enough; increase the page file size.
-
----
-
 **Does the program require an internet connection?**
 
 No, the program is looking for the key offline.
@@ -961,7 +944,7 @@ No, the program is looking for the key offline.
 **Unable to load a dictionary containing 2 billion lines.**
 
 -words and -words2  
-The program loads file lines into high-speed memory, which has a limit of 50 million lines.  
+The program loads file lines into high-speed memory, which has a limit of 60 million lines.  
 Use -file big_file.txt to read files up to 256 TB line by line.
 
 ---
